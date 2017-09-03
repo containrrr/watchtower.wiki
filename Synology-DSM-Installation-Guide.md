@@ -16,5 +16,5 @@ Steps:
 
 3. You will now be able to run Watchtower via the Synology Docker GUI. You may also set it to restart automatically within the container settings.
 
-Note: You may be able to do step 2 without using the shell (i.e. SSH) by scheduling a task like in Step 1 and deleting it after running it once. Feel free to try out any changes you like.
+Note: You may be able to do step 3 without using the shell (i.e. SSH) by scheduling a task like in Step 1 and deleting it after running it once. Feel free to try out any changes you like.
 

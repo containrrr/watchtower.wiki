@@ -14,7 +14,7 @@ Steps:
 
 3. Next, we need to download/pull and install the docker container. We can do all this with a single "docker run" command via shell. 
    1. First, SSH into Synology.
-   2. Then, run the following docker run command as sudo: `sudo docker run -d --name watchtower -v /volume1/docker/docker.sock:/var/run/docker.sock v2tec/watchtower --interval 82800 --cleanup`
+   2. Then, run the following docker run command as sudo: `sudo docker run -d --name watchtower -v /volume1/docker/docker.sock:/var/run/docker.sock containrrr/watchtower --interval 82800 --cleanup`
 
 4. You will now be able to run Watchtower via the Synology Docker GUI. You may also set it to restart automatically within the container settings.
 

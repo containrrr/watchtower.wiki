@@ -1,6 +1,8 @@
+# UPDATE 2019-06-07: Synology has updated Docker (quite some time ago) and if you use the latest version, you don't need to follow this guide. Just use the CLI (via ssh for example) to start watchtower and you are good to go.
+
 >**WARNING:** These instructions will lead to a watchtower install that nukes all your Environment settings. This will break PlexMediaServer and many other apps. Use at your own risk. [Tested on DSM 1517+ on 2017-09-03]
 
-The Docker version installed on Synology DSM 6/6.1 is older than the one supported by Watchtower. Until Synology updates Docker or Watchtower lowers the compatibility requirements, here are the steps to get it to work with an older version of Watchtower.
+The Docker version installed on Synology DSM 6/6.1 is older than the one supported by Watchtower.
 
 Steps:
 1. Create a shared folder called `docker`.
